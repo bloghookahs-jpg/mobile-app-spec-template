@@ -16,3 +16,5 @@
 [Разбор требований к кассе и работе без связи в блоге AppDiscount](https://appdiscount.ru/ru/blog/tz-na-razrabotku-mobilnogo-prilozheniya?utm_source=github&utm_medium=referral&utm_campaign=app_spec)
 
 Шаблон и пример можно свободно копировать, изменять и использовать в коммерческих проектах.
+
+[Расчёт окупаемости автоматической брони на двух сценариях](booking-economics.md)
